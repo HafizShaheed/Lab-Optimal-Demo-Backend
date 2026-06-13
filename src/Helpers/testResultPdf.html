@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+  <title>Test Report</title>
+</head>
+<style>
+  * {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    -webkit-print-color-adjust: exact;
+  }
+
+  a {
+    cursor: pointer;
+  }
+
+  .page-section {
+    padding: 40px 70px;
+    border-radius: 20px;
+    background: #ffffff;
+    margin-bottom: 30px;
+  }
+
+  .page-break {
+    page-break-before: always;
+  }
+
+  @media print {}
+</style>
+
+
+<script>
+  // Add a function to check if a page break is needed for the given section
+  function needsPageBreak(element) {
+    const rect = element.getBoundingClientRect();
+    const windowHeight = window.innerHeight || document.documentElement.clientHeight;
+
+    // Check if the element is partially or completely outside the viewport
+    return rect.bottom > windowHeight;
+  }
+</script>
+
+<body>
+  <div style="overflow-x: hidden;">
+    <div style="margin: 0 auto;
+        width: 90%;">
+      <section>
+        <div style="background: linear-gradient(
+                0deg,
+                rgba(122, 158, 160, 1) 0%,
+                rgba(132, 168, 170, 1) 24%,
+                rgba(134, 185, 185, 1) 48%,
+                rgba(152, 188, 190, 1) 74%,
+                rgba(122, 158, 160, 1) 100%
+              );border-radius: 20px;position: relative;overflow: hidden;padding: 60px 12rem;margin-top: 2rem;">
+          <h1 style="font-size: 50px;
+                color: white;
+                font-weight: 500;
+              ">
+            <%= customerName %>
+          </h1>
+          <h2 style="color: white;
+                font-size: 30px;
+                font-weight: 500;">
+            <%= testName %>
+          </h2>
+          <p style="font-size: 20px;
+                color: white;
+                font-weight: 400;">
+            <%= testsIncluded %> Test Included
+          </p>
+          <img style="position: absolute;
+               right: 6rem;
+               top: -120px;
+               width: 50%;"
+            src="https://optimamod2.webdevelopmentsolution.com.au/static/media/plusresult.635b8cfbdca9880e8c8c.png"
+            alt="">
+        </div>
+        <div class="row" style="padding: 40px 0;">
+          <div class="col-lg-8 ">
+            <h3 style="font-size: 20px;font-weight: 500;color: #4f6367;">Summary</h3>
+            <p style="font-size: 16px;font-weight: 400;color: #797f82;">
+              <%= testSummary %>
+            </p>
+          </div>
+          <div class="col-lg-4 ">
+            <div style="display: flex;
+                  align-items: center;
+                  padding: 30px 20px;
+                  gap: 18px;
+                  background: #b8d9d9;
+                  border-radius: 10px">
+              <img src='https://optimamod2.webdevelopmentsolution.com.au/static/media/DocImg.adcc08bbac5754e0642b.png'
+                alt="" />
+              <p style="font-size: 24px;
+                    color: #4f6367;
+                    font-weight: 600;"> <%= practitionerName %>
+              </p>
+            </div>
+            <p style="margin-top: 20px;color: #4f6367;">
+              Collection Date: <%= collectionDate %>
+            </p>
+          </div>
+        </div>
+
+        <%%= InsertTestPanelTemplate %%>
+
+          
+          <div style="background: #7a9ea087;
+        padding: 1rem 2rem;
+        margin-bottom: 40px;
+        border-radius: 20px;">
+            <h1 style="background: white;
+          color: #4f6367;
+          padding: 16px 10px;
+          font-weight: 600;
+          border-radius: 15px;
+          font-size: 20px;
+          text-align: center;
+    margin-bottom: 50px;">Practitioners Notes</h1>
+
+            <div className="pract-Notes">
+             
+              <%= practitionerNotes %>
+                 
+            </div>
+          </div>
+
+      </section>
+    </div>
+  </div>
+</body>
+
+</html>

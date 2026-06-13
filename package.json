@@ -1,0 +1,49 @@
+{
+  "name": "optima",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@socket.io/redis-adapter": "^8.2.1",
+    "aws-sdk": "^2.1574.0",
+    "bcrypt": "^5.1.1",
+    "body-parser": "^1.20.2",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "cron": "^3.1.6",
+    "cryptr": "^6.3.0",
+    "csurf": "^1.11.0",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mjml": "^4.15.3",
+    "mjml-core": "^4.15.3",
+    "moment": "^2.30.1",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "multer-s3": "^3.0.1",
+    "mysql2": "^3.6.2",
+    "node-schedule": "^2.1.1",
+    "nodemailer": "^6.9.7",
+    "path": "^0.12.7",
+    "prom-client": "^15.1.0",
+    "puppeteer": "^21.9.0",
+    "redis": "^4.6.13",
+    "sequelize": "^6.33.0",
+    "socket.io": "^4.7.2",
+    "socket.io-redis": "^6.1.1",
+    "stripe": "^14.12.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "sequelize-cli": "^6.6.1"
+  }
+}

@@ -1,0 +1,47 @@
+<div id="<%= biomarkerName %>" style="padding: 40px 70px;
+                      border-radius: 20px;
+                      background: #ffffff;
+                      margin-bottom: 30px;"
+                    class="page-section <%= needsPageBreak(document.getElementById('<%= biomarkerName %>')) ? 'page-break' : '' %>"
+                      >
+    <div class="row">
+        <div class="col-lg-6 ">
+            <h3 style="font-size: 20px;
+                          font-weight: 500;
+                          color: #4f6367;">
+                <%= biomarkerName %>
+            </h3>
+            <p style="font-size: 13px;
+                          font-weight: 400;
+                          color: #797f82;">
+                <%= biomarkerDescription %>
+            </p>
+        </div>
+
+        <div class="col-lg-6 range-sld">
+            <div style="padding-bottom: 30px;
+                          text-align: end;">
+
+                <%= biomarkerResult %>
+                    <%= biomarkerUnit %>
+            </div>
+            <div style="width: 100%;
+      height: 9px;
+      background: linear-gradient(90deg, rgb(238, 24, 24) 0%, rgb(31, 194, 0) <%= biomarkerOptimalMinPerc %>%, rgb(31, 194, 0) <%= biomarkerOptimalMaxPerc %>%, rgb(238, 24, 24) 100%);
+      border-radius: 50px;
+      position: relative;">
+                <span style="background: white;
+      width: 16px;
+      height: 16px;
+      position: absolute;
+      border-radius: 50%;
+      top: -4px;
+      box-shadow: 0 0 6px black;
+      left: <%= biomarkerResultPerc %>%">
+                </span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<%%= InsertBioMarkerTemplate %%>

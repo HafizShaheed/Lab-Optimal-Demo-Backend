@@ -1,0 +1,24 @@
+{
+  "development": {
+    "username": "root",
+    "password": "kdyslab@111",
+    "database": "rubin2",
+    "host": "localhost",
+    "dialect": "mysql",
+    "logging": false
+  },
+  "test": {
+    "username": "root",
+    "password": "kdys@12",
+    "database": "rubin2",
+    "host": "localhost",
+    "dialect": "mysql2"
+  },
+  "production": {
+    "username": "root",
+    "password": "kdys@12",
+    "database": "rubin2",
+    "host": "localhost",
+    "dialect": "mysql2"
+  }
+}

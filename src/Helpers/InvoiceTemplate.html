@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    @media screen and (max-width: 767px) {
+        .head {
+            font-size: 1.66rem;
+        }
+
+        .table-details tr {
+            display: grid;
+        }
+
+        .first-td {
+            padding-top: 1rem;
+        }
+
+        .table-details-2 td {
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        .head {
+            font-family: "Poppins-Medium";
+            margin: 0 3rem;
+            text-wrap: nowrap;
+            padding-top: 3rem;
+        }
+
+        body {
+            width: fit-content
+        }
+    }
+</style>
+
+<body style="background-color: #B8D9D9;  overflow-x: hidden;">
+    <div class="main-outer">
+        <div class="inner" style="background-color: #B8D9D9; ">
+            <div style="text-align: center; margin-top:20px;">
+                <img src="https://generalwebdevelopment.s3.ap-southeast-2.amazonaws.com/images/optimalogo.png"
+                    width="100px" alt>
+            </div>
+            <div class="head"
+                style="font-family: 'Poppins-Medium';  padding-top: 0rem; font-size: 1rem; color: #5A5A5A; width: 98%; margin: 0 auto;">
+                <h1>Invoice <%= InvoiceNumber %>
+                </h1>
+            </div>
+            <table class="table-details" style="margin: 0 auto; width: 98%;" width="90%">
+                <tr>
+                    <td class="first-td">
+                        <div class="box-1"
+                            style="padding: 0 1rem 0 2rem; border: 1px solid #000000; background-color: #fff; border-radius: 12px;">
+                            <h2
+                                style="font-size: 1em; font-family: 'Poppins'; font-weight: 400; color: #303030; margin-bottom: 0;">
+                                Client
+                                name</h2>
+                            <h3 style="color: #ACACAC; font-weight: 400;">
+                                <%= ClientName %>
+                            </h3>
+
+                        </div>
+
+                    </td>
+                    <td class="first-td">
+                        <div class="box-1"
+                            style="padding: 0 1rem 0 2rem; border: 1px solid #000000; background-color: #fff; border-radius: 12px;">
+                            <h2
+                                style="font-size: 1em; font-family: 'Poppins'; font-weight: 400; color: #303030; margin-bottom: 0">
+                                Order
+                                ID</h2>
+                            <h3 style="color: #ACACAC; font-weight: 400;">
+                                <%= OrderId %>
+                            </h3>
+                        </div>
+
+                    </td>
+                    <td class="first-td">
+                        <div class="box-1"
+                            style="padding: 0 1rem 0 2rem; border: 1px solid #000000; background-color: #fff; border-radius: 12px;">
+                            <h2
+                                style="font-size: 1em; font-family: 'Poppins'; font-weight: 400; color: #303030; margin-bottom: 0">
+                                Date
+                                Added</h2>
+                            <h3 style="color: #ACACAC; font-weight: 400;">
+                                <%= currentDate %>
+                            </h3>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="second-td" style="padding-top: 1rem;">
+                        <div class="box-1"
+                            style="padding: 0 1rem 0 2rem; border: 1px solid #000000; background-color: #fff; border-radius: 12px;">
+                            <h2 style="font-size: 1em; font-family: 'Poppins'; font-weight: 400; color: #303030;">
+                                Payment
+                                Method</h2>
+                            <h3 style="color: #ACACAC; font-weight: 400;">Credit
+                                Card</h3>
+                        </div>
+
+                    </td>
+                    <td class="second-td" style="padding-top: 1rem;">
+                        <div class="box-1"
+                            style="padding: 0 1rem 0 2rem; border: 1px solid #000000; background-color: #fff; border-radius: 12px;">
+                            <h2 style="font-size: 1em; font-family: 'Poppins'; font-weight: 400; color: #303030;">Phone
+                                Number</h2>
+                            <h3 style="color: #ACACAC; font-weight: 400;">
+                                <%= Phone %>
+                            </h3>
+                        </div>
+
+                    </td>
+                    <td class="second-td" style="padding-top: 1rem;">
+                        <div class="box-1"
+                            style="padding: 0 1rem 0 2rem; border: 1px solid #000000; background-color: #fff; border-radius: 12px;">
+                            <h2 style="font-size: 1em; font-family: 'Poppins'; font-weight: 400; color: #303030;">
+                                Payment
+                                Address</h2>
+                            <h3 style="color: #ACACAC; font-weight: 400;">
+                                <%= Address %>
+                            </h3>
+                        </div>
+                    </td>
+                </tr>
+            </table>
+            <div class="second-table" style="padding-top: 1rem; padding-bottom: 1rem;">
+                <table class="table-details-2 table-border-br table-border-l"
+                    style="border-bottom: 0.1px solid #B9B9B9; border-right: 0.1px solid #B9B9B9; border-left: 0.1px solid #B9B9B9; margin: 0 auto; width: 98%; background-color: #FFFFFF; border-radius: 12px;">
+                    <tr>
+                        <td class="first-row"
+                            style="font-size: 1em; background-color: #4F6367; color: #ffff; text-align: center; border-top-left-radius: 12px;">
+                            Product Name
+                        </td>
+                        <td class="second-row"
+                            style="font-size: 1em; color: #ffff; text-align: center; background-color: #4F6367;">
+                            Quantity
+                        </td>
+                        <td class="third-row"
+                            style="font-size: 1em; color: #ffff; text-align: center; background-color: #4F6367;">
+                            Unit Price
+                        </td>
+                        <td class="forth-row"
+                            style="font-size: 1em; color: #ffff; text-align: center; border-top-right-radius: 12px; background-color: #4F6367;">
+                            Total
+                        </td>
+                    </tr>
+
+                    <%= ProductTable %>
+                        <tr>
+                            <td style="text-align: center; font-size: 1em;"></td>
+                            <td style="text-align: center; font-size: 1em;"></td>
+                            <td class="snd-table-bd table-border-r"
+                                style="font-weight: bold; border-right: 0.1px solid #B9B9B9; text-align: center; font-size: 1em; border-bottom: 0.1px solid #B9B9B9; border-left: 0.1px solid #B9B9B9;">
+                                Subtotal</td>
+                            <td class style="text-align: center; font-size: 1em;">
+                                <%= Subtotal %>
+                            </td>
+                        </tr>
+
+                        <tr >
+                            <td style="text-align: center; font-size: 1em;"></td>
+                            <td style="text-align: center; font-size: 1em;"></td>
+                            <td class="snd-table-bd table-border-r"
+                                style="font-weight: bold; border-right: 0.1px solid #B9B9B9; text-align: center; font-size: 1em; border-bottom: 0.1px solid #B9B9B9; border-left: 0.1px solid #B9B9B9;">
+                                GST</td>
+                            <td class style="text-align: center; font-size: 1em;">
+                                <%= GST %>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; font-size: 1em;"></td>
+                            <td style="text-align: center; font-size: 1em;"></td>
+                            <td class="snd-table-bd table-border-r"
+                                style="font-weight: bold; border-right: 0.1px solid #B9B9B9; text-align: center; font-size: 1em; ">
+                                Total</td>
+                            
+                            <td class style="text-align: center; font-size: 1em;">
+                                <%= TotalPrice %>
+                            </td>
+                        </tr>
+                </table>
+            </div>
+        </div>
+
+    </div>
+</body>
+
+</html>
